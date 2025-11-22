@@ -1,5 +1,8 @@
 const vscode = acquireVsCodeApi();
 
+// Import DOMPurify for XSS protection
+import DOMPurify from 'dompurify';
+
 console.log('Markhub main.js loaded');
 
 // Font size state
@@ -65,7 +68,7 @@ function setupLoadingIndicator() {
                     const scrollPos = window.scrollY;
 
                     // Update content
-                    markdownBody.innerHTML = message.content;
+                    markdownBody.innerHTML = DOMPurify.sanitize(message.content);
 
                     // Re-initialize syntax highlighting for new content
                     if (typeof hljs !== 'undefined') {
