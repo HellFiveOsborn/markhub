@@ -1,0 +1,668 @@
+html {
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    background-color: var(--vscode-editor-background);
+    color: var(--vscode-editor-foreground);
+    font-family: var(--vscode-font-family);
+    padding: 20px;
+}
+
+.markdown-body {
+    box-sizing: border-box;
+    min-width: 200px;
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 45px;
+    background-color: var(--vscode-editor-background);
+    color: var(--vscode-editor-foreground);
+}
+
+@media (max-width: 767px) {
+    .markdown-body {
+        padding: 15px;
+    }
+}
+
+.markdown-body a {
+    color: var(--vscode-textLink-foreground);
+}
+
+.markdown-body pre {
+    background-color: var(--vscode-textBlockQuote-background);
+}
+
+.markdown-body code {
+    background-color: var(--vscode-textBlockQuote-background);
+}
+
+/* GitHub Alerts Styling */
+.markdown-alert {
+    padding: 0.5rem 1rem;
+    margin-bottom: 16px;
+    color: inherit;
+    border-left: 0.25em solid;
+    border-radius: 4px;
+}
+
+.markdown-alert> :first-child {
+    margin-top: 0;
+}
+
+.markdown-alert> :last-child {
+    margin-bottom: 0;
+}
+
+.markdown-alert .markdown-alert-title {
+    display: flex;
+    font-weight: 600;
+    align-items: center;
+    line-height: 1;
+    margin-bottom: 8px;
+}
+
+.markdown-alert.markdown-alert-note {
+    border-left-color: #0969da;
+    background-color: rgba(9, 105, 218, 0.1);
+}
+
+.markdown-alert.markdown-alert-tip {
+    border-left-color: #1a7f37;
+    background-color: rgba(26, 127, 55, 0.1);
+}
+
+.markdown-alert.markdown-alert-important {
+    border-left-color: #8250df;
+    background-color: rgba(130, 80, 223, 0.1);
+}
+
+.markdown-alert.markdown-alert-warning {
+    border-left-color: #9a6700;
+    background-color: rgba(154, 103, 0, 0.1);
+}
+
+.markdown-alert.markdown-alert-caution {
+    border-left-color: #d1242f;
+    background-color: rgba(209, 36, 47, 0.1);
+}
+
+/* Zoom Controls */
+.zoom-controls {
+    position: fixed;
+    top: 8px;
+    right: 16px;
+    display: flex;
+    gap: 4px;
+    z-index: 1000;
+}
+
+.zoom-btn {
+    background-color: var(--vscode-button-secondaryBackground);
+    color: var(--vscode-button-secondaryForeground);
+    border: 1px solid var(--vscode-button-border, transparent);
+    border-radius: 3px;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+    opacity: 0.6;
+    transition: opacity 0.2s, background-color 0.2s;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.zoom-btn:hover {
+    background-color: var(--vscode-button-secondaryHoverBackground);
+    opacity: 1;
+}
+
+.zoom-btn:active {
+    transform: scale(0.95);
+}
+
+.zoom-label {
+    line-height: 1;
+}
+
+/* Mermaid Controls */
+html {
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    background-color: var(--vscode-editor-background);
+    color: var(--vscode-editor-foreground);
+    font-family: var(--vscode-font-family);
+    padding: 20px;
+}
+
+.markdown-body {
+    box-sizing: border-box;
+    min-width: 200px;
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 45px;
+    background-color: var(--vscode-editor-background);
+    color: var(--vscode-editor-foreground);
+}
+
+@media (max-width: 767px) {
+    .markdown-body {
+        padding: 15px;
+    }
+}
+
+.markdown-body a {
+    color: var(--vscode-textLink-foreground);
+}
+
+.markdown-body pre {
+    background-color: var(--vscode-textBlockQuote-background);
+}
+
+.markdown-body code {
+    background-color: var(--vscode-textBlockQuote-background);
+}
+
+/* GitHub Alerts Styling */
+.markdown-alert {
+    padding: 0.5rem 1rem;
+    margin-bottom: 16px;
+    color: inherit;
+    border-left: 0.25em solid;
+    border-radius: 4px;
+}
+
+.markdown-alert> :first-child {
+    margin-top: 0;
+}
+
+.markdown-alert> :last-child {
+    margin-bottom: 0;
+}
+
+.markdown-alert .markdown-alert-title {
+    display: flex;
+    font-weight: 600;
+    align-items: center;
+    line-height: 1;
+    margin-bottom: 8px;
+}
+
+.markdown-alert.markdown-alert-note {
+    border-left-color: #0969da;
+    background-color: rgba(9, 105, 218, 0.1);
+}
+
+.markdown-alert.markdown-alert-tip {
+    border-left-color: #1a7f37;
+    background-color: rgba(26, 127, 55, 0.1);
+}
+
+.markdown-alert.markdown-alert-important {
+    border-left-color: #8250df;
+    background-color: rgba(130, 80, 223, 0.1);
+}
+
+.markdown-alert.markdown-alert-warning {
+    border-left-color: #9a6700;
+    background-color: rgba(154, 103, 0, 0.1);
+}
+
+.markdown-alert.markdown-alert-caution {
+    border-left-color: #d1242f;
+    background-color: rgba(209, 36, 47, 0.1);
+}
+
+/* Zoom Controls */
+.zoom-controls {
+    position: fixed;
+    top: 8px;
+    right: 16px;
+    display: flex;
+    gap: 4px;
+    z-index: 1000;
+}
+
+.zoom-btn {
+    background-color: var(--vscode-button-secondaryBackground);
+    color: var(--vscode-button-secondaryForeground);
+    border: 1px solid var(--vscode-button-border, transparent);
+    border-radius: 3px;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+    opacity: 0.6;
+    transition: opacity 0.2s, background-color 0.2s;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.zoom-btn:hover {
+    background-color: var(--vscode-button-secondaryHoverBackground);
+    opacity: 1;
+}
+
+.zoom-btn:active {
+    transform: scale(0.95);
+}
+
+.zoom-label {
+    line-height: 1;
+}
+
+/* Mermaid Controls */
+.mermaid-container {
+    position: relative;
+    margin: 16px 0;
+    border: 1px solid var(--vscode-panel-border);
+    border-radius: 4px;
+    padding: 16px;
+    overflow: hidden;
+    /* Remove scrollbars */
+    max-height: 600px;
+    cursor: grab;
+    /* Indicate draggable */
+}
+
+.mermaid-container:active {
+    cursor: grabbing;
+}
+
+.mermaid-container.expanded {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    max-height: 100vh;
+    z-index: 9999;
+    background: var(--vscode-editor-background);
+    margin: 0;
+    border-radius: 0;
+}
+
+.mermaid-container .mermaid {
+    transition: transform 0.2s ease;
+    transform-origin: center;
+}
+
+.mermaid-controls-top {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    display: flex;
+    gap: 4px;
+    background: var(--vscode-editor-background);
+    border: 1px solid var(--vscode-button-border);
+    border-radius: 4px;
+    padding: 4px;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.mermaid-controls-top:hover {
+    opacity: 1;
+}
+
+.mermaid-controls-bottom {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    /* Remove background and border for the container */
+    background: transparent;
+    border: none;
+    padding: 0;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.mermaid-controls-bottom:hover {
+    opacity: 1;
+}
+
+.mermaid-controls-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    margin-bottom: 16px;
+    color: inherit;
+    border-left: 0.25em solid;
+    border-radius: 4px;
+}
+
+.markdown-alert> :first-child {
+    margin-top: 0;
+}
+
+.markdown-alert> :last-child {
+    margin-bottom: 0;
+}
+
+.markdown-alert .markdown-alert-title {
+    display: flex;
+    font-weight: 600;
+    align-items: center;
+    line-height: 1;
+    margin-bottom: 8px;
+}
+
+.markdown-alert.markdown-alert-note {
+    border-left-color: #0969da;
+    background-color: rgba(9, 105, 218, 0.1);
+}
+
+.markdown-alert.markdown-alert-tip {
+    border-left-color: #1a7f37;
+    background-color: rgba(26, 127, 55, 0.1);
+}
+
+.markdown-alert.markdown-alert-important {
+    border-left-color: #8250df;
+    background-color: rgba(130, 80, 223, 0.1);
+}
+
+.markdown-alert.markdown-alert-warning {
+    border-left-color: #9a6700;
+    background-color: rgba(154, 103, 0, 0.1);
+}
+
+.markdown-alert.markdown-alert-caution {
+    border-left-color: #d1242f;
+    background-color: rgba(209, 36, 47, 0.1);
+}
+
+/* Zoom Controls */
+.zoom-controls {
+    position: fixed;
+    top: 8px;
+    right: 16px;
+    display: flex;
+    gap: 4px;
+    z-index: 1000;
+}
+
+.zoom-btn {
+    background-color: var(--vscode-button-secondaryBackground);
+    color: var(--vscode-button-secondaryForeground);
+    border: 1px solid var(--vscode-button-border, transparent);
+    border-radius: 3px;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+    opacity: 0.6;
+    transition: opacity 0.2s, background-color 0.2s;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.zoom-btn:hover {
+    background-color: var(--vscode-button-secondaryHoverBackground);
+    opacity: 1;
+}
+
+.zoom-btn:active {
+    transform: scale(0.95);
+}
+
+.zoom-label {
+    line-height: 1;
+}
+
+/* Mermaid Controls */
+.mermaid-container {
+    position: relative;
+    margin: 16px 0;
+    border: 1px solid var(--vscode-panel-border);
+    border-radius: 4px;
+    padding: 16px;
+    overflow: hidden;
+    /* Remove scrollbars */
+    max-height: 600px;
+    cursor: grab;
+    /* Indicate draggable */
+}
+
+.mermaid-container:active {
+    cursor: grabbing;
+}
+
+.mermaid-container.expanded {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    max-height: 100vh;
+    z-index: 9999;
+    background: var(--vscode-editor-background);
+    margin: 0;
+    border-radius: 0;
+}
+
+.mermaid-container .mermaid {
+    transition: transform 0.2s ease;
+    transform-origin: center;
+}
+
+.mermaid-controls-top {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    display: flex;
+    gap: 4px;
+    background: var(--vscode-editor-background);
+    border: 1px solid var(--vscode-button-border);
+    border-radius: 4px;
+    padding: 4px;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.mermaid-controls-top:hover {
+    opacity: 1;
+}
+
+.mermaid-controls-bottom {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    /* Remove background and border for the container */
+    background: transparent;
+    border: none;
+    padding: 0;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.mermaid-controls-bottom:hover {
+    opacity: 1;
+}
+
+.mermaid-controls-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+}
+
+.mermaid-btn {
+    width: 24px;
+    height: 24px;
+    padding: 4px;
+    background: var(--vscode-button-secondaryBackground);
+    color: var(--vscode-button-secondaryForeground);
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mermaid-btn:hover {
+    background: var(--vscode-button-secondaryHoverBackground);
+}
+
+.mermaid-btn i {
+    font-size: 14px;
+    color: currentColor;
+}
+
+/* Image Overlays */
+.image-container {
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+}
+
+.image-container.expanded {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 9999;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: none;
+}
+
+.image-container.expanded img {
+    max-width: 90vw;
+    max-height: 90vh;
+    object-fit: contain;
+}
+
+.image-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    transition: opacity 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-container:hover .image-overlay {
+    opacity: 1;
+}
+
+.image-container.expanded .image-overlay {
+    display: none;
+}
+
+.image-zoom-btn {
+    background: var(--vscode-button-background);
+    color: var(--vscode-button-foreground);
+    border: none;
+    border-radius: 4px;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-zoom-btn:hover {
+    background: var(--vscode-button-hoverBackground);
+}
+
+.image-zoom-btn i {
+    font-size: 16px;
+    color: currentColor;
+}
+
+.image-close-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: var(--vscode-button-background);
+    color: var(--vscode-button-foreground);
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.image-close-btn:hover {
+    background: var(--vscode-button-hoverBackground);
+}
+
+.image-close-btn i {
+    font-size: 20px;
+    color: currentColor;
+}
+
+.code-block-container {
+    position: relative;
+    display: block;
+}
+
+.code-copy-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: var(--vscode-button-secondaryBackground);
+    color: var(--vscode-button-secondaryForeground);
+    border: 1px solid var(--vscode-button-border, transparent);
+    border-radius: 3px;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.6;
+    transition: opacity 0.2s, background-color 0.2s;
+}
+
+.code-copy-btn:hover {
+    background: var(--vscode-button-secondaryHoverBackground);
+    opacity: 1;
+}
+
+.code-copy-btn.copied {
+    background: var(--vscode-button-background);
+}
+
+.code-copy-btn i {
+    font-size: 14px;
+    color: currentColor;
+}

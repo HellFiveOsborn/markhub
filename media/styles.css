@@ -1,0 +1,40 @@
+body {
+    background-color: var(--vscode-editor-background);
+    color: var(--vscode-editor-foreground);
+    font-family: var(--vscode-font-family);
+    padding: 20px;
+}
+
+.markdown-body {
+    box-sizing: border-box;
+    min-width: 200px;
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 45px;
+    background-color: var(--vscode-editor-background);
+    /* Match VS Code */
+    color: var(--vscode-editor-foreground);
+}
+
+@media (max-width: 767px) {
+    .markdown-body {
+        padding: 15px;
+    }
+}
+
+/* Override github-markdown.css to match VS Code theme */
+.markdown-body {
+    color: var(--vscode-editor-foreground);
+}
+
+.markdown-body a {
+    color: var(--vscode-textLink-foreground);
+}
+
+.markdown-body pre {
+    background-color: var(--vscode-textBlockQuote-background);
+}
+
+.markdown-body code {
+    background-color: var(--vscode-textBlockQuote-background);
+}

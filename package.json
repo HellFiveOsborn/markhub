@@ -1,0 +1,85 @@
+{
+    "name": "markhub",
+    "displayName": "Markhub",
+    "description": "A powerful Markdown editor and previewer with Mermaid support.",
+    "version": "0.0.1",
+    "icon": "images/icon.png",
+    "publisher": "HellFiveOsborn",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/HellFiveOsborn/markhub"
+    },
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "activationEvents": [
+        "onCustomEditor:markhub.preview"
+    ],
+    "main": "./dist/extension.js",
+    "contributes": {
+        "customEditors": [
+            {
+                "viewType": "markhub.preview",
+                "displayName": "Markhub Preview",
+                "selector": [
+                    {
+                        "filenamePattern": "*.md"
+                    }
+                ],
+                "priority": "default"
+            }
+        ],
+        "commands": [
+            {
+                "command": "markhub.openPreview",
+                "title": "Open Preview",
+                "category": "Markhub"
+            },
+            {
+                "command": "markhub.captureScreenshot",
+                "title": "Capture Screenshot",
+                "category": "Markhub"
+            }
+        ],
+        "keybindings": [
+            {
+                "command": "markhub.captureScreenshot",
+                "key": "ctrl+alt+s",
+                "mac": "cmd+alt+s",
+                "when": "markhub.previewFocus || activeCustomEditorId == 'markhub.preview'"
+            }
+        ],
+        "menus": {
+            "editor/context": [
+                {
+                    "command": "markhub.openPreview",
+                    "when": "resourceLangId == markdown",
+                    "group": "navigation"
+                }
+            ]
+        },
+        "configurationDefaults": {
+            "workbench.editorAssociations": {
+                "*.md": "markhub.preview"
+            }
+        }
+    },
+    "scripts": {
+        "vscode:prepublish": "npm run package",
+        "compile": "webpack",
+        "watch": "webpack --watch",
+        "package": "webpack --mode production --devtool hidden-source-map"
+    },
+    "devDependencies": {
+        "@types/vscode": "^1.80.0",
+        "@vscode/test-electron": "*",
+        "webpack": "*",
+        "webpack-cli": "*"
+    },
+    "dependencies": {
+        "markdown-it": "^13.0.1"
+    }
+}

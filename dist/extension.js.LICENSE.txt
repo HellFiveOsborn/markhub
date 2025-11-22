@@ -1,0 +1,7 @@
+/*! https://mths.be/punycode v1.4.1 by @mathias */
+
+/*! markdown-it 13.0.1 https://github.com/markdown-it/markdown-it @license MIT */
+
+/*! markdown-it-emoji 3.0.0 https://github.com/markdown-it/markdown-it-emoji @license MIT */
+
+/*! markdown-it-task-lists 2.1.0 https://github.com/revin/markdown-it-task-lists#readme by  @license {ISC} */
