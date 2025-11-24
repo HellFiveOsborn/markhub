@@ -203,6 +203,7 @@ class MarkhubEditorProvider {
         const mermaidLocalUri = webview.asWebviewUri(vscode.Uri.joinPath(this.context.extensionUri, 'media', 'libs', 'mermaid.min.js'));
         const highlightJsUri = webview.asWebviewUri(vscode.Uri.joinPath(this.context.extensionUri, 'media', 'libs', 'highlight.min.js'));
         const html2canvasUri = webview.asWebviewUri(vscode.Uri.joinPath(this.context.extensionUri, 'media', 'libs', 'html2canvas.min.js'));
+        const dompurifyUri = webview.asWebviewUri(vscode.Uri.joinPath(this.context.extensionUri, 'media', 'libs', 'dompurify.min.js'));
 
         // Icons
         const icons = {
@@ -262,6 +263,7 @@ class MarkhubEditorProvider {
                 <script src="${highlightJsUri}"></script>
                 <script src="${mermaidLocalUri}"></script>
                 <script src="${html2canvasUri}"></script>
+                <script src="${dompurifyUri}"></script>
                 <script>
                     // Initialize syntax highlighting
                     if (typeof hljs !== 'undefined') {

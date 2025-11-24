@@ -1,7 +1,7 @@
 const vscode = acquireVsCodeApi();
 
 // Import DOMPurify for XSS protection
-import DOMPurify from 'dompurify';
+// DOMPurify is loaded via script tag in HTML
 
 console.log('Markhub main.js loaded');
 

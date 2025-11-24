@@ -2,7 +2,7 @@
     "name": "markhub",
     "displayName": "Markhub",
     "description": "A powerful Markdown editor and previewer with Mermaid support.",
-    "version": "0.0.1",
+    "version": "0.0.13",
     "icon": "images/icon.png",
     "publisher": "HellFiveOsborn",
     "repository": {
